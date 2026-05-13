@@ -3,6 +3,7 @@
 
 #include <iostream>
 #include <iomanip>
+#include <tuple>
 #include <limits>
 #include <string>
 #include <vector>
@@ -12,9 +13,9 @@ using namespace std;
 // ─── Terminal helpers ────
 void clearScreen() {
 #ifdef _WIN32
-    system("cls");
+    std::ignore = system("cls");
 #else
-    system("clear");
+    std::ignore = system("clear");
 #endif
 }
 
